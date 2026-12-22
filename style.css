@@ -1,9 +1,9 @@
 :root {
   --preto: #121014;
   --grafite: #1F1B22;
-  --rosa: #FF2E88;
+  --rosa: #FFA6C9;
   --coral: #FF7A59;
-  --claro: #FFF6F9;
+  --claro: #FFE6F0;
   --cinza: #C9C2CC;
 }
 
@@ -92,9 +92,9 @@ mark { background: transparent; color: inherit; border: 1px dashed var(--coral);
 .passos li { counter-increment: passo; border-top: 2px solid var(--grafite); padding-top: 1rem; }
 .passos li::before { content: counter(passo); display: block; color: var(--rosa); font: italic 700 3.5rem/1 "Barlow Condensed", sans-serif; }
 
-details { border-bottom: 1px solid #e8d5dd; }
+details { border-bottom: 1px solid #f2bfd4; }
 summary { cursor: pointer; font-weight: 700; padding: 1.1rem 0; }
-summary::marker { color: var(--rosa); }
+summary::marker { color: #B8336A; }
 details p { padding-bottom: 1.25rem; }
 
 .final { text-align: center; background: radial-gradient(ellipse at bottom, #4a1832, var(--preto) 70%); }
